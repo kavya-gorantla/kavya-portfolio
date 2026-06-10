@@ -1,0 +1,6 @@
+This is a placeholder for Gorantla Kavya Sree's resume PDF file.
+To configure this:
+1. Generate your professional resume as a PDF (e.g., from Google Docs, Word, or Canva).
+2. Save the file with the name "resume.pdf".
+3. Overwrite this file at 'public/resume.pdf' in your project folder.
+4. When you deploy, the download buttons will automatically fetch your actual PDF!
