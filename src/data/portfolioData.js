@@ -157,7 +157,7 @@ export const projectsData = [
       "Deployed application to Streamlit Community Cloud"
     ],
     overview: "The AI Resume Screening System streamlines the recruitment process by leveraging Natural Language Processing and Machine Learning. Built with Python and deployed via Streamlit, the system allows users to upload resumes and input job descriptions. It then parses the text, extracts key skills and qualifications, and calculates a match score to automatically rank candidates. This dramatically reduces manual screening time and improves hiring efficiency.",
-    githubLink: null,
+    githubLink: "https://github.com/kavya-gorantla/AI-Resume-Screening-System",
     liveLink: "https://ai-resume-screening-system-cgespng7ahfkohexqraeay.streamlit.app/"
   }
 ];
