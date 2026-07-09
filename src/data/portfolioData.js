@@ -142,6 +142,23 @@ export const projectsData = [
     overview: "This project involved cleaning, wrangling, and analyzing multi-million row e-commerce sales records. SQL queries were written to extract key indicators like Monthly Recurring Revenue (MRR), Customer Lifetime Value (CLV), average order values, and region-wise performance. These datasets were connected to Power BI to construct dynamic, interactive dashboards featuring drill-downs, filtering, and customer segmentation matrices, providing stakeholders with clear, actionable growth insights.",
     githubLink: "https://github.com/kavya-gorantla/ecommerce-sql-powerbi",
     liveLink: null
+  },
+  {
+    id: 4,
+    title: "AI Resume Screening System",
+    category: "ai_ml",
+    categoryLabel: "AI & Machine Learning",
+    technologies: ["Python", "Streamlit", "NLP", "Machine Learning"],
+    description: "Developed an AI-powered resume screening application that automates candidate evaluation by analyzing resumes against job descriptions.",
+    highlights: [
+      "Built an interactive web interface using Streamlit",
+      "Implemented NLP techniques for text extraction and matching",
+      "Automated resume ranking based on job requirements",
+      "Deployed application to Streamlit Community Cloud"
+    ],
+    overview: "The AI Resume Screening System streamlines the recruitment process by leveraging Natural Language Processing and Machine Learning. Built with Python and deployed via Streamlit, the system allows users to upload resumes and input job descriptions. It then parses the text, extracts key skills and qualifications, and calculates a match score to automatically rank candidates. This dramatically reduces manual screening time and improves hiring efficiency.",
+    githubLink: null,
+    liveLink: "https://ai-resume-screening-system-cgespng7ahfkohexqraeay.streamlit.app/"
   }
 ];
 
